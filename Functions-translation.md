@@ -1,2 +1,1 @@
-# Functions translation
-## Arithmetic functions
+# Arithmetic functions
